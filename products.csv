@@ -1,0 +1,4 @@
+id,title,price_cents,currency,description,image,tags
+mystery_pack_smeargle,Smeargle Mystery Pack,1299,usd,A curated mystery pack with a playful Smeargle vibe. Sleeved + protected.,assets/smeargle-placeholder.png,"['mystery', 'sealed', 'smeargle']"
+vintage_lot_3,Vintage Singles Lot (3),2499,usd,Three vintage singles of varying condition. Great binder fillers or upgrades.,assets/vintage-placeholder.png,"['vintage', 'singles']"
+booster_box_ripship,Booster Box Rip & Ship (Deposit),5000,usd,Deposit for a live rip & ship booster box opening. Final total due at checkout on stream.,assets/box-placeholder.png,"['rip&ship', 'sealed']"
